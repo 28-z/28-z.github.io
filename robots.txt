@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://28-z.github.io/sitemap-index.xml
